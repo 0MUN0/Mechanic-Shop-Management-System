@@ -8,6 +8,8 @@
 *.userosscache
 *.sln.docstates
 *.suo
+*.sln
+*.slnx
 
 # Rider / JetBrains
 .idea/
