@@ -1,0 +1,21 @@
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio & VS Code files
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# Rider / JetBrains
+.idea/
+
+# Logs & temp files
+*.log
+*.tmp
+
+# Secrets & local configs (لحماية مفاتيح الاتصال)
+appsettings.Development.json
+.env
